@@ -50,7 +50,7 @@ Captura 8: la sesión SSH abierta, con el prompt de la consola
 
 
 ## Captura 10: pestaña de instantáneas de g05b-consola
-<img width="976" height="761" alt="image" src="https://github.com/user-attachments/assets/8ddad52b-eeb7-49c1-abfa-6858dee8b63f" />
+<img width="1919" height="815" alt="image" src="https://github.com/user-attachments/assets/6541a9d8-cd09-4f08-a32a-465603a91c5c" />
 
 
 ## Código del sprint
