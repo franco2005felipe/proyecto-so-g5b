@@ -12,7 +12,8 @@ Captura 1: editor de particiones durante la instalación
 | `swap` | 2 GB | Igual a la RAM de la VM, por si falta memoria |
 | `/home` | 4.8 GB | Los archivos de los usuarios, separados del sistema |
 
-Captura 2: lsblk, df -h y cat /etc/fstab, con el prompt usuario@g05<img width="1912" height="1071" alt="Zorin_Navegadores_Editores" src="https://github.com/user-attachments/assets/8b400663-3ab8-4f96-bf26-10b1f90b5609" />
+Captura 2: lsblk, df -h y cat /etc/fstab, con el prompt usuario@g05 <img width="1916" height="1036" alt="image" src="https://github.com/user-attachments/assets/7417e8b8-c33b-4886-99da-eb39c6bd4051" />
+
 -grafica y la salida de date
 
 Captura 3: los dos navegadores y los dos editores abiertos
