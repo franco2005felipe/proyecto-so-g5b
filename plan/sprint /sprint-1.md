@@ -38,6 +38,7 @@ Captura 6: ip a en las dos VMs, mostrando una dirección en cada interfaz
 
 Captura 7: ping de la gráfica a la consola y de la consola a la gráfica
 <img width="1461" height="1020" alt="evidencia ping fedora" src="https://github.com/user-attachments/assets/b688572b-10e0-4bbb-af6b-09cc765ec486" />
+<img width="1919" height="1039" alt="grafica_red_ping" src="https://github.com/user-attachments/assets/8e1aa287-bb79-4f88-86b7-c12028741bbc" />
 
 ## 4. SSH
 Captura 8: la sesión SSH abierta, con el prompt de la consola
