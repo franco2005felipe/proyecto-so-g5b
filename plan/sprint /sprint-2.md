@@ -13,6 +13,15 @@ acceso permitido a Julián y denegado al usuario nobody
 - chown permitió cambiar el propietario del archivo.
 - chmod permitió modificar sus permisos de lectura y escritura.
 <img width="1913" height="1031" alt="sprint2-punto2" src="https://github.com/user-attachments/assets/b2e2a7f2-4c95-4c93-9f73-dd147f3cf1ba" />
+comandos: sudo whoami
+su - julian
+sudo whoami
+exit
+sudo ls -l /srv/proyecto/prueba.txt
+sudo chown felipe:proyecto /srv/proyecto/prueba.txt
+sudo chmod 660 /srv/proyecto/prueba.txt
+sudo ls -l /srv/proyecto/prueba.txt
+date
 
 
 ## 3. Firewall
