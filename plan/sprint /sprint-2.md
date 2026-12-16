@@ -9,6 +9,11 @@ acceso permitido a Julián y denegado al usuario nobody
 
 
 ## 2. Sudo y permisos
+- Felipe tiene permisos de administrador porque pertenece al grupo wheel de Fedora, mientras que Julián no.
+- chown permitió cambiar el propietario del archivo.
+- chmod permitió modificar sus permisos de lectura y escritura.
+<img width="1913" height="1031" alt="sprint2-punto2" src="https://github.com/user-attachments/assets/b2e2a7f2-4c95-4c93-9f73-dd147f3cf1ba" />
+
 
 ## 3. Firewall
 
