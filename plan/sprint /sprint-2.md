@@ -1,6 +1,8 @@
 # Sprint 2 - Servicios
 
 ## 1. Usuarios y grupos
+<img width="1912" height="1030" alt="sprint2-punto1" src="https://github.com/user-attachments/assets/b5d8e5a3-7a7a-4619-a77a-6ced30041a7b" />
+
 
 ## 2. Sudo y permisos
 
