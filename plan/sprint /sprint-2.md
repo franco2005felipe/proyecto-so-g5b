@@ -37,6 +37,12 @@ date
 
 
 ## 4. Llave SSH y actualización
+acceso remoto desde Zorin a Fedora mediante una llave SSH, sin contraseña.
+<img width="1917" height="1016" alt="sprint2-punto4-llave-ssh" src="https://github.com/user-attachments/assets/9e23eda8-78a0-4922-930e-bab26a759f91" />
+actualización de los paquetes de Fedora mediante sudo dnf upgrade --refresh
+<img width="1917" height="1022" alt="sprint2-punto4-actualizacion" src="https://github.com/user-attachments/assets/33c5fafb-8c67-42b3-9ee2-1b8f20e04ed0" />
+
+
 
 ## 5. Script gráfico
 
