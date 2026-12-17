@@ -25,6 +25,16 @@ date
 
 
 ## 3. Firewall
+- Firewall activo en Fedora.
+- SSH como único servicio permitido.
+- Puerto 8080 cerrado antes de realizar las pruebas de conexión.
+<img width="1913" height="1005" alt="sprint2-punto3-acceso-bloqueado" src="https://github.com/user-attachments/assets/04c42759-2a43-47c5-a155-ad70478b3fd8" />
+- Prueba de conexión desde Zorin hacia Fedora mediante curl.
+- Acceso bloqueado inicialmente por el firewall.
+- Conexión exitosa después de habilitar el puerto 8080.
+<img width="1919" height="1037" alt="sprint2-punto3-pruebas-conexion" src="https://github.com/user-attachments/assets/20a4c5b9-5612-43b9-91d2-22fab29037f6" />
+
+
 
 ## 4. Llave SSH y actualización
 
