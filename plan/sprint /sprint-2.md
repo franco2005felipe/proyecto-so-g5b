@@ -59,7 +59,10 @@ Creamos un script en Bash llamado backup.sh que recibe una ruta por argumento, v
 <img width="1288" height="900" alt="image" src="https://github.com/user-attachments/assets/c86bdb24-f4dd-4f6c-ac58-d91094eddb59" />
 
 ## 7. Procesos
+n esta captura consultamos la jerarquía y atributos de los procesos mediante pgrep, pstree y el archivo /proc/$$/status del kernel, además de listar con ps los procesos en sus cuatro estados principales: R (en ejecución), S (en espera), T (detenido con señal STOP) y Z (proceso zombi terminado pendiente de ser recogido por su padre).
+<img width="990" height="814" alt="image" src="https://github.com/user-attachments/assets/a010f1dc-c779-4d38-8504-7ff96d127389" />
 
+En esta captura ejecutamos la herramienta interactiva top para supervisar en tiempo real el consumo de CPU, el uso de memoria RAM y swap, la prioridad (PR y NI) y el estado activo de los procesos del sistema operativo.
 <img width="1352" height="902" alt="image" src="https://github.com/user-attachments/assets/610cd237-0556-4e2c-b126-913f1be97313" />
 
 ## 8. Docker Engine
