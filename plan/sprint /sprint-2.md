@@ -45,6 +45,14 @@ actualización de los paquetes de Fedora mediante sudo dnf upgrade --refresh
 
 
 ## 5. Script gráfico
+Lanzador del contador de archivos.
+creación del lanzador gráfico para ejecutar el script desde el menú de Zorin.
+<img width="1917" height="1017" alt="sprint2-punto5-lanzador" src="https://github.com/user-attachments/assets/ded7322c-0027-49b1-9a6f-437772ece70b" />
+Resultado de la ejecución del script.
+ejecución del script Bash que identifica y cuenta los archivos .txt mediante una función, un ciclo for y una condición if.
+<img width="1917" height="1016" alt="sprint2-punto5-ejecucion" src="https://github.com/user-attachments/assets/289554cf-da45-4aa4-8975-36cbe1bc3b39" />
+
+
 
 ## 6. Script de consola
 
