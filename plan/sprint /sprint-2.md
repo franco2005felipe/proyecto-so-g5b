@@ -55,8 +55,12 @@ ejecución del script Bash que identifica y cuenta los archivos .txt mediante un
 
 
 ## 6. Script de consola
+Creamos un script en Bash llamado backup.sh que recibe una ruta por argumento, verifica que la carpeta exista y genera una copia de seguridad comprimida del directorio /srv/proyecto.
+<img width="1288" height="900" alt="image" src="https://github.com/user-attachments/assets/c86bdb24-f4dd-4f6c-ac58-d91094eddb59" />
 
 ## 7. Procesos
+
+<img width="1352" height="902" alt="image" src="https://github.com/user-attachments/assets/610cd237-0556-4e2c-b126-913f1be97313" />
 
 ## 8. Docker Engine
 
