@@ -35,8 +35,44 @@ Se utilizó el comando docker rm para eliminar el contenedor contenedor5b y se c
 
 
 ## 3. Docker Hub
+###Etiquetado de la imagen
+  Se inició sesión en Docker Hub y se etiquetó la imagen grupo5b:v1 con el nombre del repositorio para prepararla antes de su publicación.
+  <img width="1917" height="1015" alt="docker-tag" src="https://github.com/user-attachments/assets/be62d4a2-9e1e-455a-be8b-8612e14c6ab5" />
+###Publicación de la imagen
+Se utilizó el comando `docker push` para publicar correctamente la imagen del grupo 5B en el repositorio público de Docker Hub con la etiqueta v1.
+<img width="1917" height="1017" alt="docker-push" src="https://github.com/user-attachments/assets/66ab778c-39e4-4116-8456-dbae5ea25008" />
+###Verificación en Docker Hub
+Se comprobó que la imagen del grupo 5B se encuentra publicada correctamente en Docker Hub con la etiqueta v1 y está disponible de forma pública.
+[Imagen publicada en Docker Hub](https://hub.docker.com/r/felipefranco21/grupo5b)
+<img width="1917" height="972" alt="docker-hub" src="https://github.com/user-attachments/assets/6d319bdb-f628-4aea-89c3-99736d81b9ec" />
+### Eliminación y descarga de la imagen
+Se eliminó la imagen local y se descargó nuevamente desde Docker Hub utilizando el comando `docker pull`. Después, se verificó que la imagen con la etiqueta v1 apareciera nuevamente en la lista de imágenes disponibles.
+<img width="1917" height="1020" alt="docker-pull" src="https://github.com/user-attachments/assets/bd224983-3bd7-4565-a9c8-60b508937b66" />
+### Verificación del funcionamiento de la imagen descargada
+Se ejecutó un contenedor con la imagen descargada desde Docker Hub y se comprobó que el usuario estudiante y las herramientas Git y GCC funcionan correctamente.
+<img width="1917" height="1020" alt="docker-verificacion" src="https://github.com/user-attachments/assets/b65be426-ad14-432e-98fe-672a1f13e215" />
 
 ## 4. Kubernetes
+
+### Instalación de Minikube
+Se descargó e instaló Minikube en Fedora para trabajar con Kubernetes. Después, se verificó que la instalación fuera correcta utilizando el comando `minikube version`.
+<img width="1917" height="1015" alt="minikube-instalacion" src="https://github.com/user-attachments/assets/760805ad-5fb6-4b55-8ec9-b7f92336dee1" />
+###Inicio y verificación de Minikube.
+Se inició Minikube utilizando Docker y se verificó que todos los componentes del clúster de Kubernetes se encuentran funcionando correctamente.
+<img width="1917" height="1025" alt="minikube-status" src="https://github.com/user-attachments/assets/cdd39131-ca59-4648-99cf-d57d1772c9f3" />
+###Verificación del nodo de Kubernetes.
+Se verificó el nodo de Kubernetes mediante el comando get nodes, comprobando que Minikube se encuentra activo y en estado Ready.
+<img width="1917" height="1016" alt="kubernetes-nodes" src="https://github.com/user-attachments/assets/46d1eec1-44f9-497e-b544-9cc5784fb36e" />
+###Verificación de los pods de Kubernetes.
+Se verificó el estado de los pods del clúster de Kubernetes, comprobando que todos los componentes del sistema se encuentran activos y funcionando correctamente.
+<img width="1917" height="1020" alt="kubernetes-pods" src="https://github.com/user-attachments/assets/55c20707-7627-43c0-aef4-59e040afcbd3" />
+
+
+
+
+
+
+
 
 ## 5. Sitio web
 
