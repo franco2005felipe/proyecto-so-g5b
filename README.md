@@ -59,6 +59,10 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 
 Durante este proyecto aprendí a manejar diferentes distribuciones de Linux, tanto en la máquina gráfica como en la de consola. También aprendí a utilizar Docker y Kubernetes, herramientas que no conocía mucho al comenzar. Una de las dificultades que tuve fue la descarga de imágenes en Kubernetes, la cual solucioné cargando directamente la imagen en Minikube. Si volviera a realizar el proyecto, organizaría mejor mi tiempo y revisaría los comandos antes de ejecutarlos.
 
+## Declaración de uso de inteligencia artificial
+
+Durante el desarrollo del proyecto se utilizó ChatGPT como herramienta de apoyo para comprender algunos comandos de Linux, resolver errores, configurar Docker y Kubernetes y organizar la documentación del sitio web. Los comandos fueron ejecutados y comprobados en las máquinas virtuales, y las evidencias corresponden a las actividades realizadas durante el proyecto.
+
 ## Repositorio del proyecto
 
 En nuestro repositorio de GitHub se encuentran los códigos, archivos, capturas de pantalla y evidencias de las actividades realizadas durante el proyecto.
