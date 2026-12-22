@@ -66,6 +66,20 @@ Se verificó el nodo de Kubernetes mediante el comando get nodes, comprobando qu
 ###Verificación de los pods de Kubernetes.
 Se verificó el estado de los pods del clúster de Kubernetes, comprobando que todos los componentes del sistema se encuentran activos y funcionando correctamente.
 <img width="1917" height="1020" alt="kubernetes-pods" src="https://github.com/user-attachments/assets/55c20707-7627-43c0-aef4-59e040afcbd3" />
+Creación del Deployment con dos réplicas.
+<img width="1917" height="1022" alt="kubernetes-2-replicas" src="https://github.com/user-attachments/assets/29aaead3-bfeb-48c5-9144-c72a4a13688c" />
+Se creó un Deployment en Kubernetes utilizando la imagen del grupo 5B, verificando que las dos réplicas se encuentran activas y funcionando correctamente.
+
+#Escalado del Deployment a cuatro réplicas.
+<img width="1917" height="1017" alt="kubernetes-4-replicas" src="https://github.com/user-attachments/assets/8a1e835f-e59f-4e33-8459-a4b8d46bc824" />
+Se aumentó el número de réplicas de dos a cuatro mediante el comando de escalado de Kubernetes, comprobando que los cuatro pods se encuentran activos y funcionando correctamente.
+
+#Recuperación automática de un pod.
+<img width="1917" height="1020" alt="kubernetes-recuperacion-pod" src="https://github.com/user-attachments/assets/733afbc7-1cf3-4b10-aaac-3e62f1757a40" />
+Se eliminó uno de los cuatro pods para comprobar que Kubernetes crea automáticamente uno nuevo y mantiene la cantidad de réplicas establecida.
+
+
+
 
 
 
