@@ -53,6 +53,12 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 | Iniciar servicios | `sudo systemctl start servicio` | `sudo systemctl start servicio` |
 | Detener servicios | `sudo systemctl stop servicio` | `sudo systemctl stop servicio` |
 
+## Conclusiones
+
+### Luis Felipe Franco Agudelo
+
+Durante este proyecto aprendí a manejar diferentes distribuciones de Linux, tanto en la máquina gráfica como en la de consola. También aprendí a utilizar Docker y Kubernetes, herramientas que no conocía mucho al comenzar. Una de las dificultades que tuve fue la descarga de imágenes en Kubernetes, la cual solucioné cargando directamente la imagen en Minikube. Si volviera a realizar el proyecto, organizaría mejor mi tiempo y revisaría los comandos antes de ejecutarlos.
+
 ## Repositorio del proyecto
 
 En nuestro repositorio de GitHub se encuentran los códigos, archivos, capturas de pantalla y evidencias de las actividades realizadas durante el proyecto.
