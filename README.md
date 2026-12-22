@@ -40,6 +40,19 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 - [Sprint 2](plan/sprint%20/sprint-2.html)
 - [Sprint 3](plan/sprint%20/sprint-3.html)
 
+## Cuadro comparativo de las distribuciones
+
+| Característica | Zorin OS 18.1 | Fedora Server 45 |
+|---|---|---|
+| Instalador | Ubiquity | Anaconda |
+| Herramienta de particionado | Particionado manual del instalador | Particionado personalizado de Anaconda |
+| Instalar paquetes | `sudo apt install paquete` | `sudo dnf install paquete` |
+| Actualizar paquetes | `sudo apt update && sudo apt upgrade` | `sudo dnf upgrade` |
+| Firewall | UFW | Firewalld |
+| Grupo de administradores | sudo | wheel |
+| Iniciar servicios | `sudo systemctl start servicio` | `sudo systemctl start servicio` |
+| Detener servicios | `sudo systemctl stop servicio` | `sudo systemctl stop servicio` |
+
 ## Repositorio del proyecto
 
 En nuestro repositorio de GitHub se encuentran los códigos, archivos, capturas de pantalla y evidencias de las actividades realizadas durante el proyecto.
