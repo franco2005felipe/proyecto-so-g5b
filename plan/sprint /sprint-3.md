@@ -51,6 +51,10 @@ Se eliminó la imagen local y se descargó nuevamente desde Docker Hub utilizand
 ### Verificación del funcionamiento de la imagen descargada
 Se ejecutó un contenedor con la imagen descargada desde Docker Hub y se comprobó que el usuario estudiante y las herramientas Git y GCC funcionan correctamente.
 <img width="1917" height="1020" alt="docker-verificacion" src="https://github.com/user-attachments/assets/b65be426-ad14-432e-98fe-672a1f13e215" />
+### Documentación de la imagen en Docker Hub.
+<img width="1400" height="887" alt="dockerhub-readme" src="https://github.com/user-attachments/assets/86f58758-d453-45e1-9c4b-1e3ee814cdbe" />
+Se documentó la distribución base, las herramientas instaladas y el comando para ejecutar el contenedor del grupo 5B.
+
 
 ## 4. Kubernetes
 
