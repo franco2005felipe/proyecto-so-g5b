@@ -25,10 +25,10 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 
 ## Distribuciones utilizadas
 
-| Máquina virtual | Distribución | Tipo de entorno |
-|---|---|---|
-| Máquina gráfica | Zorin OS | Interfaz gráfica |
-| Máquina de consola | Fedora | Línea de comandos |
+| Máquina virtual | Distribución | Versión | Tipo de entorno |
+|---|---|---|---|
+| Máquina gráfica | Zorin OS | 18.1 | Interfaz gráfica |
+| Máquina de consola | Fedora Linux | 45 (Server Edition) | Línea de comandos |
 
 ## Repositorio del proyecto
 
