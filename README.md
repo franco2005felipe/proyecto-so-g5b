@@ -1,2 +1,37 @@
 # proyecto-so-g5b
-Proyecto Final de Sistemas Operativos - grupo 5
+# Proyecto de Sistemas Operativos – Grupo 5B
+
+## Objetivo del proyecto
+
+Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos mediante la instalación, configuración y administración de máquinas virtuales Linux. También buscamos aprender sobre el manejo de archivos, comandos, procesos, contenedores Docker y Kubernetes, utilizando GitHub para documentar las actividades realizadas durante los tres sprints.
+
+## Integrantes y aportes
+
+### Luis Felipe Franco Agudelo
+
+- Configuración y manejo de la máquina virtual Zorin OS con interfaz gráfica.
+- Realización de actividades en la máquina virtual Fedora de consola.
+- Creación y manejo de imágenes y contenedores Docker.
+- Publicación de imágenes en Docker Hub.
+- Instalación, configuración y pruebas de Kubernetes.
+- Organización de evidencias y configuración de GitHub Pages.
+
+### Julian Andres Duque Velazques
+
+- Configuración y manejo de la máquina virtual Fedora de consola.
+- Apoyo en el desarrollo de las actividades de los sprints.
+- Organización y actualización del repositorio de GitHub.
+- Apoyo en la documentación de las actividades y evidencias del proyecto.
+
+## Distribuciones utilizadas
+
+| Máquina virtual | Distribución | Tipo de entorno |
+|---|---|---|
+| Máquina gráfica | Zorin OS | Interfaz gráfica |
+| Máquina de consola | Fedora | Línea de comandos |
+
+## Repositorio del proyecto
+
+En nuestro repositorio de GitHub se encuentran los códigos, archivos, capturas de pantalla y evidencias de las actividades realizadas durante el proyecto.
+
+[Repositorio del grupo 5B](https://github.com/franco2005felipe/proyecto-so-g5b)
