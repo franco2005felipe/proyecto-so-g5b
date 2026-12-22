@@ -36,9 +36,9 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 
 ## Desarrollo del proyecto
 
-- [Sprint 1](plan/sprint/sprint-1.html)
-- [Sprint 2](plan/sprint/sprint-2.html)
-- [Sprint 3](plan/sprint/sprint-3.html)
+- [Sprint 1](plan/sprint%20/sprint-1.html)
+- [Sprint 2](plan/sprint%20/sprint-2.html)
+- [Sprint 3](plan/sprint%20/sprint-3.html)
 
 ## Repositorio del proyecto
 
