@@ -30,6 +30,10 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 | Máquina gráfica | Zorin OS | 18.1 | Interfaz gráfica |
 | Máquina de consola | Fedora Linux | 45 (Server Edition) | Línea de comandos |
 
+### Ficha de verificación
+
+[Consultar ficha de verificación de las distribuciones](plan/ficha%20-%20version.html)
+
 ## Repositorio del proyecto
 
 En nuestro repositorio de GitHub se encuentran los códigos, archivos, capturas de pantalla y evidencias de las actividades realizadas durante el proyecto.
