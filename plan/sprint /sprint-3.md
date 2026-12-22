@@ -35,13 +35,13 @@ Se utilizó el comando docker rm para eliminar el contenedor contenedor5b y se c
 
 
 ## 3. Docker Hub
-###Etiquetado de la imagen
+### Etiquetado de la imagen
   Se inició sesión en Docker Hub y se etiquetó la imagen grupo5b:v1 con el nombre del repositorio para prepararla antes de su publicación.
   <img width="1917" height="1015" alt="docker-tag" src="https://github.com/user-attachments/assets/be62d4a2-9e1e-455a-be8b-8612e14c6ab5" />
-###Publicación de la imagen
+### Publicación de la imagen
 Se utilizó el comando `docker push` para publicar correctamente la imagen del grupo 5B en el repositorio público de Docker Hub con la etiqueta v1.
 <img width="1917" height="1017" alt="docker-push" src="https://github.com/user-attachments/assets/66ab778c-39e4-4116-8456-dbae5ea25008" />
-###Verificación en Docker Hub
+### Verificación en Docker Hub
 Se comprobó que la imagen del grupo 5B se encuentra publicada correctamente en Docker Hub con la etiqueta v1 y está disponible de forma pública.
 [Imagen publicada en Docker Hub](https://hub.docker.com/r/felipefranco21/grupo5b)
 <img width="1917" height="972" alt="docker-hub" src="https://github.com/user-attachments/assets/6d319bdb-f628-4aea-89c3-99736d81b9ec" />
