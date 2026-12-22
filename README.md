@@ -58,6 +58,9 @@ Aplicar los conocimientos adquiridos durante el curso de Sistemas Operativos med
 ### Luis Felipe Franco Agudelo
 
 Durante este proyecto aprendí a manejar diferentes distribuciones de Linux, tanto en la máquina gráfica como en la de consola. También aprendí a utilizar Docker y Kubernetes, herramientas que no conocía mucho al comenzar. Una de las dificultades que tuve fue la descarga de imágenes en Kubernetes, la cual solucioné cargando directamente la imagen en Minikube. Si volviera a realizar el proyecto, organizaría mejor mi tiempo y revisaría los comandos antes de ejecutarlos.
+### Julian Andres Duque Velazques
+
+Durante este proyecto aprendí a manejar Linux desde la consola y a utilizar diferentes comandos para administrar el sistema. También mejoré mis conocimientos sobre GitHub y la organización de archivos y evidencias en un repositorio. Una dificultad fue familiarizarme con algunos comandos, pero con la práctica y el trabajo en equipo pude comprenderlos mejor. Si volviera a realizar el proyecto, dedicaría más tiempo a practicar los comandos y organizar las actividades desde el principio.
 
 ## Declaración de uso de inteligencia artificial
 
